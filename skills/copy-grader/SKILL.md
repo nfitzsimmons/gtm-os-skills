@@ -33,6 +33,7 @@ Most requests are A then C: grade, then fix.
 
 ```
 ## Copy Grade: <weighted total>/100
+Band: <band, or "edge: <lower> / <upper>">
 
 | Principle (weight) | Score | Points | Evidence / why |
 |---|---|---|---|
@@ -46,7 +47,17 @@ Most requests are A then C: grade, then fix.
 3. ...
 ```
 
-5. **Rank fixes by points recoverable**, which is score gap × weight, so effort goes where it moves the number most. A 40-point miss on a 15-weight principle beats a 10-point miss on a 5-weight one.
+5. **Report the band with the number.** Under the scorecard title, add `Band: <band>`. The number sorts and ranks drafts well but is noisy on its own, so the band is the verdict and the low-scoring principles are the reason.
+
+   | Score | Band |
+   | --- | --- |
+   | 90 to 100 | Ship |
+   | 70 to 89 | One revision pass |
+   | 50 to 69 | Significant rewrite |
+   | 0 to 49 | Rewrite from the idea, not from the draft |
+
+   A score within 5 points of an edge (45 to 55, 65 to 75, 85 to 95) is reported as the edge, naming both bands, never as a verdict for one side. On high-stakes copy at an edge, a second independent grade breaks the tie. The band rules are adapted from thescottking/b2b-pmm-skills (MIT, Copyright (c) 2026 Scott King), whose own blind study had two scorers differ by a mean of 6 points while the rank and band held.
+6. **Rank fixes by points recoverable**, which is score gap × weight, so effort goes where it moves the number most. A 40-point miss on a 15-weight principle beats a 10-point miss on a 5-weight one.
 
 ## Mode B: Build a rubric from a master or domain
 
