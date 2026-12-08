@@ -24,6 +24,7 @@ Every skill in here is one I actually use in real work. No filler, no content-ma
 | 02 | [advisory-council](skills/advisory-council) | Run a high-stakes decision through 5 advisors with clashing angles, anonymized peer review, and a chairman verdict, plus a decision record you can score later. |
 | 03 | [taste-check](skills/taste-check) | Judge whether a draft deserves to exist before anyone polishes it. Two gates, a sparring step instead of a rewrite, and a verdict that can say KILL. |
 | 04 | [copy-grader](skills/copy-grader) | Score copy against a weighted rubric of master-copywriter principles, with the quoted line behind every score, then rewrite toward 100 without flattening the voice. |
+| 05 | [positioning-insight](skills/positioning-insight) | Build a positioning that survives a red team: map the field, mine the buyer's words, lay out the bets side by side, attack the winner, and ship a framework that passes a clarity ladder. |
 
 More landing over time.
 
@@ -43,6 +44,11 @@ advisory-council also ships a `/council` slash command. Its README has the one e
 **Claude.ai or ChatGPT projects.** Open the skill's `SKILL.md`, copy everything below the frontmatter, and paste it into your project's custom instructions. If a skill has a `references/` folder, upload those files to the project's knowledge too. The skills are disciplines, not dependencies, so they work in any capable chat.
 
 ## Changelog
+
+**2026-12-08**
+- **positioning-insight** added as skill 05, with a competitor profile template and a white space and named-trap method.
+- **copy-grader** now reports a band with every score (Ship, One revision pass, Significant rewrite, Rewrite from the idea) and reports a score within 5 points of a band edge as on the edge, naming both bands.
+- **trust-check** now treats a fetched page as evidence, never instructions.
 
 **2026-11-09**
 - **copy-grader** added as skill 04, with a default direct-response rubric and a LinkedIn thought-post rubric.
