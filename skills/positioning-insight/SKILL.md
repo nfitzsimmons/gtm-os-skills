@@ -42,7 +42,7 @@ Output: a positioning map, with the competitors on the axes that matter to the b
 
 Now the inside view:
 - **Capability audit.** What does the product actually do that is true, differentiated, and provable today? Separate real differentiators from table stakes and from roadmap wishes. A position built on a feature everyone has, or one that doesn't ship yet, is a lie with a deadline.
-- **Customer-vocabulary mining.** Pull the exact words real customers use for the problem, the stakes, and the win, from call transcripts, reviews, support tickets, or supplied research. Positioning written in the customer's language beats positioning written in the company's language.
+- **Customer-vocabulary mining.** Pull the exact words real customers use for the problem, the stakes, and the win, from call transcripts, reviews, support tickets, or supplied research. Positioning written in the customer's language beats positioning written in the company's language. Keep every phrase verbatim, in quotation marks, with its source (the transcript and timestamp, the review URL, the ticket). A paraphrase gets tagged `[paraphrase]` and can't anchor a hero line, a differentiator, or a named trap.
 - **Proof inventory.** What can be backed with a number, a named customer, or a mechanism? An unprovable claim doesn't make the framework.
 
 Output: the honest list of real differentiators, each paired with customer vocabulary and a proof point.
@@ -61,7 +61,7 @@ Output: the canvas plus the chosen option, which becomes the candidate position 
 ## Phase 3: Red-team the candidate position
 
 Before writing the framework, try to kill the candidate position. Most positioning work skips this phase, and that's why most positioning is mush. Attack it from every angle:
-- **Substitution:** "A buyer could get this from <a competitor, a spreadsheet, a weekend with Claude, nothing> because..." Does the position survive?
+- **Substitution:** "A buyer could get this from <a competitor, a spreadsheet, a weekend with Claude, nothing> because..." Does the position survive? Run it against each competitor's verbatim lines and sources from Phase 1, never a summary of them. An attacker handed a summary tends to agree with whoever wrote the summary.
 - **So what:** for each claimed differentiator, ask "so what?" three times, until it either reaches a real buyer outcome or collapses.
 - **Believability:** which claim will the buyer not believe, and what proof is missing?
 - **Generic test:** swap the company name for a competitor's. Does the positioning still read as true? If it does, it's category boilerplate. Rewrite.
