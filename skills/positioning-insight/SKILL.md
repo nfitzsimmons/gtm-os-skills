@@ -1,6 +1,6 @@
 ---
 name: positioning-insight
-description: Build a defensible positioning for a product or company in four phases: competitor and category context, an internal audit plus customer-vocabulary mining, a red-team attack on the candidate position, and a framework output that has to pass a clarity ladder. Use for "position this product," "what's our positioning," "build a positioning framework," "where do we win," sharpening a value proposition, or sizing up how another company positions itself (a competitor, a partner, or a company you're interviewing with). Produces a finished framework, not a chat. For headline and page copy written from the framework, use a copywriting skill after this one.
+description: Build a defensible positioning for a product or company in four phases (competitor and category context, an internal audit plus customer-vocabulary mining, a red-team attack on the candidate position, and a framework output that has to pass a clarity ladder). Use for "position this product," "what's our positioning," "build a positioning framework," "where do we win," sharpening a value proposition, or sizing up how another company positions itself (a competitor, a partner, or a company you're interviewing with). Produces a finished framework, not a chat. For headline and page copy written from the framework, use a copywriting skill after this one.
 ---
 
 # Positioning Insight
