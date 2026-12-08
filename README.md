@@ -45,6 +45,9 @@ advisory-council also ships a `/council` slash command. Its README has the one e
 
 ## Changelog
 
+**2026-12-08 (later)**
+- **positioning-insight** now keeps customer wording verbatim with a source on every quote, tags anything else `[paraphrase]` so it can't anchor the position, and runs the substitution attack against competitors' verbatim lines instead of a summary. Prompted by a comment on the launch post.
+
 **2026-12-08**
 - **positioning-insight** added as skill 05, with a competitor profile template and a white space and named-trap method.
 - **copy-grader** now reports a band with every score (Ship, One revision pass, Significant rewrite, Rewrite from the idea) and reports a score within 5 points of a band edge as on the edge, naming both bands.
